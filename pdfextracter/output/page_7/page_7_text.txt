@@ -1,0 +1,47 @@
+Safety Data Sheet
+acc. to Regulation (EC) No. 1907/2006 (REACH)
+Hydrogen peroxide solution 3%
+Version number: GHS 1.0 Date of compilation: 2024-07-19
+10.6 Hazardous decomposition products
+Reasonably anticipated hazardous decomposition products produced as a result of use, storage, spill and heating are
+not known. Hazardous combustion products: see section 5.
+SECTION 11: Toxicological information
+11.1 Information on toxicological effects
+Test data are not available for the complete mixture.
+Classification procedure
+The method for classification of the mixture is based on ingredients of the mixture (additivity formula).
+Classification acc. to GHS
+Acute toxicity
+Shall not be classified as acutely toxic.
+Acute toxicity estimate (ATE) of components
+Name of substance CAS No Exposure route ATE
+Hydrogen peroxide 7722-84-1 oral 1,026 mg/kg
+Hydrogen peroxide 7722-84-1 inhalation: vapour 11 mg/l/4h
+Skin corrosion/irritation
+Shall not be classified as corrosive/irritant to skin.
+Serious eye damage/eye irritation
+Causes serious eye irritation.
+Respiratory or skin sensitisation
+Shall not be classified as a respiratory or skin sensitiser.
+Germ cell mutagenicity
+Shall not be classified as germ cell mutagenic.
+Carcinogenicity
+Shall not be classified as carcinogenic.
+Reproductive toxicity
+Shall not be classified as a reproductive toxicant.
+Specific target organ toxicity - single exposure
+Shall not be classified as a specific target organ toxicant (single exposure).
+Specific target organ toxicity - repeated exposure
+Shall not be classified as a specific target organ toxicant (repeated exposure).
+Aspiration hazard
+Shall not be classified as presenting an aspiration hazard.
+11.2 Information on other hazards
+There is no additional information.
+SECTION 12: Ecological information
+12.1 Toxicity
+Shall not be classified as hazardous to the aquatic environment.
+12.2 Persistence and degradability
+Data are not available.
+12.3 Bioaccumulative potential
+Data are not available.
+United Kingdom: en Page: 7 / 11

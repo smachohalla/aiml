@@ -1,0 +1,35 @@
+SECTION 9: Physical and chemical properties
+9.1 Information on basic physical and chemical properties
+Physical state liquid
+Colour colourless
+Odour characteristic
+Melting point/freezing point not determined
+Boiling point or initial boiling point and boiling 100 °C at 1,013 mbar
+range
+Flammability non-combustible
+Lower and upper explosion limit not determined
+United Kingdom: en Page: 5 / 11
+Safety Data Sheet
+acc. to Regulation (EC) No. 1907/2006 (REACH)
+Hydrogen peroxide solution 3%
+Version number: GHS 1.0 Date of compilation: 2024-07-19
+Flash point not determined
+Auto-ignition temperature not determined
+Decomposition temperature not relevant
+pH (value) not determined
+Kinematic viscosity not determined
+Solubility(ies) not determined
+Partition coefficient
+Partition coefficient n-octanol/water (log value) this information is not available
+Vapour pressure 23 hPa
+Density and/or relative density
+Density 1.01 g/
+cm³
+Relative vapour density information on this property is not available
+Particle characteristics not relevant (liquid)
+9.2 Other information
+Information with regard to physical hazard hazard classes acc. to GHS (physical hazards):
+classes not relevant
+Other safety characteristics
+Liquid content 100 %
+Solid content 0 %

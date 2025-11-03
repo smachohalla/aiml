@@ -1,0 +1,49 @@
+Safety Data Sheet
+acc. to Regulation (EC) No. 1907/2006 (REACH)
+Hydrogen peroxide solution 3%
+Version number: GHS 1.0 Date of compilation: 2024-07-19
+Relevant PNECs of components
+Name of substance CAS No Endpoint Threshold Organism Environmental Exposure time
+level compartment
+Hydrogen peroxide 7722-84-1 PNEC 0.013 mg/l aquatic organisms freshwater short-term (single
+instance)
+Hydrogen peroxide 7722-84-1 PNEC 0.013 mg/l aquatic organisms marine water short-term (single
+instance)
+Hydrogen peroxide 7722-84-1 PNEC 4.66 mg/l aquatic organisms sewage treatment short-term (single
+plant (STP) instance)
+Hydrogen peroxide 7722-84-1 PNEC 0.047 mg/kg aquatic organisms freshwater sediment short-term (single
+instance)
+Hydrogen peroxide 7722-84-1 PNEC 0.047 mg/kg aquatic organisms marine sediment short-term (single
+instance)
+Hydrogen peroxide 7722-84-1 PNEC 0.002 mg/kg terrestrial organ- soil short-term (single
+isms instance)
+8.2 Exposure controls
+Appropriate engineering controls
+General ventilation.
+Individual protection measures (personal protective equipment)
+Eye/face protection
+Wear eye/face protection.
+Skin protection
+- Hand protection
+Wear suitable gloves. Chemical protection gloves are suitable, which are tested according to EN 374. Check leak-tight-
+ness/impermeability prior to use. In the case of wanting to use the gloves again, clean them before taking off and air
+them well. For special purposes, it is recommended to check the resistance to chemicals of the protective gloves men-
+tioned above together with the supplier of these gloves.
+- Other protection measures
+Take recovery periods for skin regeneration. Preventive skin protection (barrier creams/ointments) is recommended.
+Wash hands thoroughly after handling.
+Respiratory protection
+In case of inadequate ventilation wear respiratory protection.
+Environmental exposure controls
+Use appropriate container to avoid environmental contamination. Keep away from drains, surface and ground water.
+SECTION 9: Physical and chemical properties
+9.1 Information on basic physical and chemical properties
+Physical state liquid
+Colour colourless
+Odour characteristic
+Melting point/freezing point not determined
+Boiling point or initial boiling point and boiling 100 °C at 1,013 mbar
+range
+Flammability non-combustible
+Lower and upper explosion limit not determined
+United Kingdom: en Page: 5 / 11

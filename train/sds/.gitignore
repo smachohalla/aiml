@@ -1,0 +1,8 @@
+venv/
+./venv
+env/
+my_env/
+./extracted_sections
+./sections_output
+extracted_sections/
+sections_output/

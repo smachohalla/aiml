@@ -1,0 +1,30 @@
+SECTION 2: Hazards identification
+2.1 Classification of the substance or mixture
+Classification acc. to GHS
+Section Hazard class Category Hazard class and cat- Hazard state-
+egory ment
+3.3 serious eye damage/eye irritation 2 Eye Irrit. 2 H319
+For full text of abbreviations: see SECTION 16.
+2.2 Label elements
+Labelling
+- Signal word warning
+- Pictograms
+GHS07
+- Hazard statements
+H319 Causes serious eye irritation.
+United Kingdom: en Page: 1 / 11
+Safety Data Sheet
+acc. to Regulation (EC) No. 1907/2006 (REACH)
+Hydrogen peroxide solution 3%
+Version number: GHS 1.0 Date of compilation: 2024-07-19
+- Precautionary statements
+P280 Wear protective gloves/protective clothing/eye protection/face protection/hearing protec-
+tion/….
+P305+P351+P338 IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present
+and easy to do. Continue rinsing.
+P337+P313 If eye irritation persists: Get medical advice/attention.
+2.3 Other hazards
+Results of PBT and vPvB assessment
+Does not contain a PBT-/vPvB-substance at a concentration of ≥ 0,1%.
+Endocrine disrupting properties
+Does not contain an endocrine disruptor (ED) at a concentration of ≥ 0,1%.

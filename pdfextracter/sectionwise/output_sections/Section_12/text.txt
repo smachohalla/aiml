@@ -1,0 +1,21 @@
+SECTION 12: Ecological information
+12.1 Toxicity
+Shall not be classified as hazardous to the aquatic environment.
+12.2 Persistence and degradability
+Data are not available.
+12.3 Bioaccumulative potential
+Data are not available.
+United Kingdom: en Page: 7 / 11
+Safety Data Sheet
+acc. to Regulation (EC) No. 1907/2006 (REACH)
+Hydrogen peroxide solution 3%
+Version number: GHS 1.0 Date of compilation: 2024-07-19
+12.4 Mobility in soil
+Data are not available.
+12.5 Results of PBT and vPvB assessment
+According to the results of its assessment, this substance is not a PBT or a vPvB. Does not contain a PBT-/vPvB-sub-
+stance at a concentration of ≥ 0,1%.
+12.6 Endocrine disrupting properties
+Does not contain an endocrine disruptor (ED) at a concentration of ≥ 0,1%.
+12.7 Other adverse effects
+Data are not available.

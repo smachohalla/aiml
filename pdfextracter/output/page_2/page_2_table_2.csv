@@ -1,0 +1,11 @@
+Name of substance,Specific Conc. Limits,M-Factors,ATE,Exposure route
+Hydrogen peroxide,"Ox. Liq. 1; H271: C ≥ 70 %
+Ox. Liq. 2; H272: 50 % ≤ C < 70 %
+Skin Corr. 1A; H314: C ≥ 70 %
+Skin Corr. 1B; H314: 50 % ≤ C < 70 %
+Skin Irrit. 2; H315: 35 % ≤ C < 50 %
+Eye Dam. 1; H318: C ≥ 8 %
+Eye Irrit. 2; H319: 5 % ≤ C < 8 %
+STOT SE 3; H335: C ≥ 35 %",-,"1,026 mg/kg
+11 mg/l/4h","oral
+inhalation: vapour"
