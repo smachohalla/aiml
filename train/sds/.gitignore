@@ -6,3 +6,7 @@ my_env/
 ./sections_output
 extracted_sections/
 sections_output/
+**/venv*/
+**/.venv*/
+**/venv311*/
+**/.venv311*/

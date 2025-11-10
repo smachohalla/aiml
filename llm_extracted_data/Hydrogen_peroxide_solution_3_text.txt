@@ -1,0 +1,51 @@
+Version number: GHS 1.0 Date of compilation: 2024-07-19
+
+|Abbr<br>.|Descriptionsofusedabbreviations|
+|---|---|
+|REACH|Registration, Evaluation, Authorisation and Restriction of Chemicals|
+|RID|Règlement concernant le transport International ferroviaire des marchandises Dangereuses (Regulations<br>concerning the International carriage of Dangerous goods by Rail)|
+|Skin Corr.|Corrosive to skin|
+|Skin Irrit.|Irritant to skin|
+|STEL|Short-term exposure limit|
+|STOT SE|Specific target organ toxicity - single exposure|
+|TWA|Time-weighted average|
+|VOC|Volatile Organic Compounds|
+|vPvB|Very Persistent and very Bioaccumulative|
+|WEL|Workplace exposure limit|
+
+
+
+**Key literature references and sources for data**
+
+Agreement concerning the International Carriage of Dangerous Goods by Road (ADR). Regulations concerning the International Carriage of Dangerous Goods by Rail (RID). International Maritime Dangerous Goods Code (IMDG). Dangerous Goods Regulations (DGR) for the air transport (IATA).
+
+
+**Classification procedure**
+
+Physical and chemical properties: The classification is based on tested mixture.
+Health hazards, Environmental hazards: The method for classification of the mixture is based on ingredients of the mixture (additivity formula).
+
+
+**List of relevant phrases (code and full text as stated in section 2 and 3)**
+
+|Code|Text|
+|---|---|
+|H271|May cause fire or explosion; strong oxidiser.|
+|H302|Harmful if swallowed.|
+|H314|Causes severe skin burns and eye damage.|
+|H318|Causes serious eye damage.|
+|H319|Causes serious eye irritation.|
+|H332|Harmful if inhaled.|
+|H335|May cause respiratory irritation.|
+|H412|Harmful to aquatic life with long lasting effects.|
+
+
+
+**Disclaimer**
+
+
+This information is based upon the present state of our knowledge. This SDS has been compiled and is solely intended
+for this product.
+
+
+United Kingdom: en Page: 11 / 11
