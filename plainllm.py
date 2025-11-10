@@ -8,7 +8,7 @@ import os
 # IMPORTANT: Change this path to your actual PDF file location.
 # Example: INPUT_PDF = "C:\\Users\\YourName\\Documents\\report.pdf"
 INPUT_PDF = "E:\\aiml\\data\\pdf\\h202.pdf"
-OUTPUT_MD_FILE = "extracted_output.md"
+OUTPUT_MD_FILE = "h202.md"
 # If you want to extract images as separate files in the same directory:
 EXTRACT_IMAGES = True
 
